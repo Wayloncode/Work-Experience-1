@@ -45,6 +45,8 @@
 
           <label for="message">How can we help?</label>
           <textarea id="message" name="message" required></textarea>
+          <input type="text" id="honeypot" name="honeypot" tabindex="-1" autocomplete="off">
+          <input type="hidden" id="timeSpent" name="timeSpent" />
 
           <button class="btn" type="submit">Send message</button>
           <p class="form-status" id="form-status" role="status"></p>
